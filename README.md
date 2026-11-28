@@ -17,7 +17,7 @@ The English and Russian versions are aligned in content: the same sections, para
 
 The goals of people, civilizations and artificial agents are today set subjectively and are bounded by the planning horizon of whoever sets them. The paper takes three steps toward an objective goal.
 
-**1. "Ought" is "is" in the future (§2).** In a naturalistic picture of the world the normative premise is not independent. What ought to be is the part of the future state of the world that depends on the agent's actions. "An agent ought to do X" then means: among the available actions, X gives the highest probability that the agent, its descendants, its collective or its lineage will be part of the future that is realized. This is a descriptive statement in the future tense, and it can be checked.
+**1. "Ought" is "is" in the future (§2).** In a naturalistic picture of the world the normative premise is not independent. What ought to be is the part of the future state of the world that depends on the agent's actions. What ought to be is what ought to be done by an agent, and the main thing about it is that it be carried out. "An agent ought to do X" then means: among the actions available to the agent, X has the highest probability of becoming part of the future that is realized. This is a descriptive statement in the future tense, and it can be checked.
 
 **2. The TIMEP hypothesis (§3–§4).** Large open dissipative systems are chaotic, so the equations of motion are a poor forecasting tool for them. A statistical principle is needed. TIMEP extends the maximum entropy production principle (MEP) to non-stationary systems: under constant external constraints, a system evolves along the physically admissible trajectory on which the most entropy is produced over the whole duration of the process,
 
@@ -29,7 +29,7 @@ TIMEP is a principle for a given space–time scale: the boundary and the extern
 
 **3. Entropic consequentialism (§5–§6).** Substituting TIMEP as the law of the future gives a criterion of choice: among the available actions one ought to choose the one for which the forecast total entropy production Σ(T) of the system, over the longest horizon and within the widest boundary, is the largest. The ethics rests on TIMEP but goes beyond it: life expands its own boundary and changes its own external conditions, so a reasoning agent plans over a sequence of expanding scales. Beyond the planning horizon the rational strategy is to maximize a sustainable rate and acceleration of entropy production.
 
-**Consequences (§7).** Collectivism, pluralism, protection of the weak, sustainable development rather than sustainable stagnation, accelerationism, movement up the Kardashev scale, growth of scale, a non-anthropocentric ethics that applies to artificial agents, and ethical convergence of independent agents. Objections and open questions are discussed in §8.
+**Consequences (§7).** Survival and reproduction as a consequence rather than a premise, collectivism, pluralism, protection of the weak, sustainable development rather than sustainable stagnation, accelerationism, movement up the Kardashev scale, growth of scale, a non-anthropocentric ethics that applies to artificial agents, and ethical convergence of independent agents. Objections and open questions are discussed in §8.
 
 ## Key ideas
 
